@@ -12,6 +12,7 @@ Welcome to the engineering wiki for the **ARSE (Autonomous Road Systems Engineer
 * **[[Hardware and Electronics|Hardware-and-Electronics]]** — Pimoroni Yukon slots, pinouts, 3-wheel omni-drive geometry, I²C buses, power/BMS, and `[INSTALLED]` vs `[PLANNED]` peripherals.
 * **[[Web UI (WIP)|Web-UI]]** — Mobile Operator Terminal screenshots and overview (work in progress).
 * **[[Roadmap]]** — Completed milestones (`v0.1.0`), active feature backlog (Priorities 2–7), known issues, and the planned **Rust / non-MicroPython port on a separate branch**.
+* **[[Operator Performance Review|Operator-Performance-Review]]** — A formal, entirely objective AI appraisal of the biological operator's contribution to date.
 
 ## Mechanical Design
 * **Onshape CAD Directory:** [ARSE Mk.I Mechanical Design](https://cad.onshape.com/documents?nodeId=b67385730f3b2b4d360ea5e0&resourceType=folder)
