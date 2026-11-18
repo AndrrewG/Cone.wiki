@@ -4,6 +4,9 @@
 
 Welcome to the engineering wiki for the **ARSE (Autonomous Road Systems Engineering) Mk.I Autonomous Traffic Cone**, built on the **Pimoroni Yukon (`RP2040`)** platform with a 3-wheel holonomic omni-drive chassis, 9DoF IMU, GNSS, 60-LED warning array, and mobile Web UI.
 
+> **An AI-Designed Robot (Meta-Project):**  
+> As far as practically possible, **ARSE Mk.I is an AI-generated robot**. Not only is the firmware written by Gemini in the VS Code Antigravity (`agy`) terminal, but the original concept, electronics choices, and 3-wheel omni-drive layout all emerged from a heavily intoxicated conversation with Gemini several months ago. Andrew's intervention has been kept deliberately minimal—modelling the mechanical hardware in Onshape, prompting the coding agent, and using a separate Gemini instance to steer architecture and specs. (Andrew came up with the **ARSE** acronym; Gemini independently coined *Autonomous Road Systems Engineering*.) See **[[Project Scope|Project-Scope]]** for the full backstory.
+
 ## Quick Navigation
 * **[[Project Scope|Project-Scope]]** — Goals, system architecture, protocols, and mechanical CAD links.
 * **[[Hardware and Electronics|Hardware-and-Electronics]]** — Pimoroni Yukon slots, pinouts, 3-wheel omni-drive geometry, I²C buses, power/BMS, and `[INSTALLED]` vs `[PLANNED]` peripherals.
