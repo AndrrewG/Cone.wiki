@@ -10,6 +10,7 @@ Welcome to the engineering wiki for the **ARSE (Autonomous Road Systems Engineer
 ## Quick Navigation
 * **[[Project Scope|Project-Scope]]** — Goals, system architecture, protocols, and mechanical CAD links.
 * **[[Hardware and Electronics|Hardware-and-Electronics]]** — Pimoroni Yukon slots, pinouts, 3-wheel omni-drive geometry, I²C buses, power/BMS, and `[INSTALLED]` vs `[PLANNED]` peripherals.
+* **[[Web UI (WIP)|Web-UI]]** — Mobile Operator Terminal screenshots and overview (work in progress).
 * **[[Roadmap]]** — Completed milestones (`v0.1.0`), active feature backlog (Priorities 2–7), known issues, and the planned **Rust / non-MicroPython port on a separate branch**.
 
 ## Mechanical Design

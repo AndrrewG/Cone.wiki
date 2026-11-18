@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Project Scope|Project-Scope]]
 * [[Hardware and Electronics|Hardware-and-Electronics]]
+* [[Web UI (WIP)|Web-UI]]
 * [[Roadmap]]
 
 ### External Links
